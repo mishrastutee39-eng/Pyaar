@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Will You Be My Valentine?</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffd6e7, #ff9ebc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .container {
+        z-index: 2;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+        color: #b30059;
+        margin-bottom: 40px;
+    }
+
+    button {
+        padding: 15px 35px;
+        font-size: 18px;
+        border: none;
+        border-radius: 40px;
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #yesBtn {
+        background-color: #ff4d88;
+        color: white;
+        margin-right: 20px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    #yesBtn:hover {
+        transform: scale(1.1);
+    }
+
+    #noBtn {
+        background-color: #666;
+        color: white;
+        position: fixed;
+        top: 60%;
+        left: 55%;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Sahil Nair will you be my Valentine? ❤️</h1>
+    <button id="yesBtn">Yes 💖</button>
+</div>
+
+<button id="noBtn">No 💔</button>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+
+    function moveButton() {
+        const btnWidth = noBtn.offsetWidth;
+        const btnHeight = noBtn.offsetHeight;
+
+        const maxX = window.innerWidth - btnWidth;
+        const maxY = window.innerHeight - btnHeight;
+
+        const randomX = Math.random() * maxX;
+        const randomY = Math.random() * maxY;
+
+        noBtn.style.left = randomX + "px";
+        noBtn.style.top = randomY + "px";
+    }
+
+    // Desktop hover
+    noBtn.addEventListener("mouseenter", moveButton);
+
+    // Mobile tap
+    noBtn.addEventListener("touchstart", function(e){
+        e.preventDefault();
+        moveButton();
+    });
+
+    // Click safety
+    noBtn.addEventListener("click", function(e){
+        e.preventDefault();
+        moveButton();
+    });
+
+    document.getElementById("yesBtn").addEventListener("click", () => {
+        window.location.href = "success.html";
+    });
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Will You Be My Valentine?</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffd6e7, #ff9ebc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .container {
+        z-index: 2;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+        color: #b30059;
+        margin-bottom: 40px;
+    }
+
+    button {
+        padding: 15px 35px;
+        font-size: 18px;
+        border: none;
+        border-radius: 40px;
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #yesBtn {
+        background-color: #ff4d88;
+        color: white;
+        margin-right: 20px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    #yesBtn:hover {
+        transform: scale(1.1);
+    }
+
+    #noBtn {
+        background-color: #666;
+        color: white;
+        position: fixed;
+        top: 60%;
+        left: 55%;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Sahil Nair will you be my Valentine? ❤️</h1>
+    <button id="yesBtn">Yes 💖</button>
+</div>
+
+<button id="noBtn">No 💔</button>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+
+    function moveButton() {
+        const btnWidth = noBtn.offsetWidth;
+        const btnHeight = noBtn.offsetHeight;
+
+        const maxX = window.innerWidth - btnWidth;
+        const maxY = window.innerHeight - btnHeight;
+
+        const randomX = Math.random() * maxX;
+        const randomY = Math.random() * maxY;
+
+        noBtn.style.left = randomX + "px";
+        noBtn.style.top = randomY + "px";
+    }
+
+    // Desktop hover
+    noBtn.addEventListener("mouseenter", moveButton);
+
+    // Mobile tap
+    noBtn.addEventListener("touchstart", function(e){
+        e.preventDefault();
+        moveButton();
+    });
+
+    // Click safety
+    noBtn.addEventListener("click", function(e){
+        e.preventDefault();
+        moveButton();
+    });
+
+    document.getElementById("yesBtn").addEventListener("click", () => {
+        window.location.href = "success.html";
+    });
+</script>
+
+</body>
+</html>
